@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pdf
+*.pyc
+Untitled.ipynb
+.DS_Store
